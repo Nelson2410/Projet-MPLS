@@ -1,0 +1,94 @@
+# Fichiers de configuration GNS3/EVE-NG
+*.gns3
+*.gns3project
+*.lock
+project-files/
+*.unl
+*.db
+
+# Fichiers de sauvegarde des routeurs Cisco
+*.cfg.bak
+*.conf.bak
+*-confg
+running-config-*
+startup-config-*
+
+# Images IOS (trop volumineuses pour Git)
+*.bin
+*.image
+*.qcow2
+*.vmdk
+*.img
+
+# Logs et fichiers de débogage
+*.log
+debug/
+*.pcap
+*.cap
+captures/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Dossiers de travail GNS3
+*_files/
+project-files/
+.gns3/
+
+# Fichiers Python (si scripts d'automatisation)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Fichiers Ansible (si automatisation)
+*.retry
+.ansible/
+collections/
+roles/downloaded/
+
+# Documentation temporaire
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+.~lock.*
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers de monitoring
+*.rrd
+monitoring/data/
+grafana/data/
+
+# Certificats et clés privées (SÉCURITÉ)
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Fichiers de configuration personnels
+local_config.yaml
+.env
+.env.local
+
+# Sauvegardes
+backup/
+*.backup
+*.bak
